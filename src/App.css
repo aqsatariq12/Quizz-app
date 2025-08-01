@@ -1,0 +1,142 @@
+body {
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.quiz-container {
+  max-width: 700px;
+  margin: 50px auto;
+  background-color: #ffffffdd;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.question-card h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.options button {
+  background-color: #fff;
+  border: 2px solid #4facfe;
+  color: #4facfe;
+  padding: 12px 20px;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.options button:hover {
+  background-color: #4facfe;
+  color: #fff;
+}
+
+.timer {
+  margin-top: 20px;
+  font-weight: bold;
+  font-size: 18px;
+  color: #e63946;
+}
+
+.progress {
+  margin-top: 10px;
+  font-style: italic;
+}
+
+.result {
+  text-align: center;
+  padding: 40px;
+  background-color: #ffffffcc;
+  border-radius: 20px;
+}
+
+.restart-btn {
+  padding: 10px 20px;
+  font-size: 1rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: background-color 0.3s ease;
+}
+
+.restart-btn:hover {
+  background-color: #0056b3;
+}
+
+.start-screen {
+  text-align: center;
+  background: #ffffffcc;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 1s ease-in;
+}
+
+.start-screen h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.start-screen p {
+  font-size: 1.1rem;
+  color: #555;
+}
+
+.start-screen ul {
+  text-align: left;
+  margin: 20px auto;
+  padding: 0;
+  list-style: none;
+  max-width: 300px;
+}
+
+.start-screen li {
+  background-color: #e8f4ff;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 10px;
+  font-weight: 500;
+  color: #333;
+}
+
+.start-btn {
+  padding: 12px 24px;
+  background-color: #28a745;
+  color: white;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: background 0.3s ease;
+}
+
+.start-btn:hover {
+  background-color: #218838;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
